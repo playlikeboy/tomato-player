@@ -58,8 +58,8 @@ The core also mirrors player state onto the root as data attributes (`data-pause
 | Learn | `@tomato-player/skin-learn` | `learn({ rates, seekStep, chapterPanel })` | Courses, LMS platforms, lectures. |
 | Campus | `@tomato-player/skin-campus` | `campus({ playLabel, autoplayInView, errorMessage, theme })` | Playful brands, launch videos, portrait. |
 | Stream *(unofficial)* | `@tomato-player/skin-stream` | `stream({ subtitle, onNext, nextLabel, onBack })` | Episodic catalogs. |
-| Tube *(unofficial)* | `@tomato-player/skin-tube` | `tube({ onNext, onTheater })` | Video-platform layouts with theater mode. |
-| Feed *(unofficial)* | `@tomato-player/skin-feed` | `feed({ autoplayInView })` | Social feeds with muted autoplay. |
+| Tube *(unofficial)* | `@tomato-player/skin-tube` | `tube({ onNext, onTheater })` | YouTube-style layout with theater mode. |
+| Feed *(unofficial)* | `@tomato-player/skin-feed` | `feed({ autoplayInView })` | Facebook Watch-style layout with muted autoplay. |
 
 Stream, Tube and Feed are unofficial, platform-inspired designs. They contain no logos, fonts or assets of any company and imply no affiliation. See [Skins and theming](skins.md) for screenshots and every option.
 

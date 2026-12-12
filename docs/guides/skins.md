@@ -11,8 +11,8 @@
 | **Learn** | `@tomato-player/skin-learn` | Education. Speed chips, ±10 s, chapter panel, large readable captions. |
 | **Campus** | `@tomato-player/skin-campus` | Ported from the CampusLoop landing page. Paper sticker strip, "Play the video" pill, sticker captions, tap to unmute, muted autoplay in view, 9:16 on portrait phones. |
 | Stream *(unofficial)* | `@tomato-player/skin-stream` | Streaming-service patterns: big icons, ±10, centered title, next episode. |
-| Tube *(unofficial)* | `@tomato-player/skin-tube` | Video-platform patterns: thin expanding progress, theater toggle. |
-| Feed *(unofficial)* | `@tomato-player/skin-feed` | Social-feed patterns: muted autoplay in view, tap to unmute, compact bar. |
+| Tube *(unofficial)* | `@tomato-player/skin-tube` | YouTube-style layout: red progress line, white icons, cast, theater toggle. |
+| Feed *(unofficial)* | `@tomato-player/skin-feed` | Facebook Watch-style layout: muted autoplay in view, tap to unmute, white progress. |
 
 > Stream, Tube and Feed are **unofficial, platform-inspired** designs. They contain no logos, fonts or assets of any company and imply no affiliation or endorsement.
 

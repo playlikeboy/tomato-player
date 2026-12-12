@@ -123,8 +123,8 @@ Every skin is its own package (0.6–2.7 KB gz), is themeable with tokens, and c
 | <img src=".github/assets/skin-learn.png" width="180" alt="" /> | **Learn**<br/>`@tomato-player/skin-learn` | Courses: speed chips, ±10 s, chapter panel, big captions |
 | <img src=".github/assets/skin-campus.png" width="180" alt="" /> | **Campus**<br/>`@tomato-player/skin-campus` | Ported from the [CampusLoop](https://campusloop.space) landing page: paper sticker strip, sticker captions, tap to unmute, 9:16 on phones |
 | <img src=".github/assets/skin-stream.png" width="180" alt="" /> | **Stream** *(unofficial)*<br/>`@tomato-player/skin-stream` | Streaming-service patterns, next-episode flow |
-| <img src=".github/assets/skin-tube.png" width="180" alt="" /> | **Tube** *(unofficial)*<br/>`@tomato-player/skin-tube` | Video-platform patterns, theater mode |
-| <img src=".github/assets/skin-feed.png" width="180" alt="" /> | **Feed** *(unofficial)*<br/>`@tomato-player/skin-feed` | Social-feed patterns: muted autoplay in view |
+| <img src=".github/assets/skin-tube.png" width="180" alt="" /> | **Tube** *(unofficial)*<br/>`@tomato-player/skin-tube` | YouTube-style layout: red progress line, white icons, theater mode |
+| <img src=".github/assets/skin-feed.png" width="180" alt="" /> | **Feed** *(unofficial)*<br/>`@tomato-player/skin-feed` | Facebook Watch-style layout: muted autoplay in view, white progress |
 
 ```ts
 cinema({ eyebrow: 'Original', tokens: { accent: '#38bdf8', radius: '0px' } });

@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- **skin-tube:** follows the video-platform player layout more closely: a red progress line with a round playhead, one row of white icons, a cast button, a circular play overlay and theater mode.
+- **skin-feed:** follows the social watch layout more closely: a white progress line at the bottom edge, a compact row with play, mute, time, settings and fullscreen, and a tap-to-unmute pill.
+- **docs and site:** README, skin guides and the website catalogue describe the two layouts; community files (Dependabot, CODEOWNERS, funding) added.
+
 ## 0.1.0 (2026-12-12)
 
 First public release, published to npm as `tomato-player` and 24 `@tomato-player/*` packages.

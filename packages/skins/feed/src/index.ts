@@ -30,7 +30,7 @@ export const feed = createSkin<FeedOptions>({
         group('tp-feed-unmute', unmuteButton(p, { restart: false })),
         group(
           'tp-controls tp-autohide',
-          group('tp-row', playButton(p), timeDisplay(p), spacer(), settingsMenu(p, [speedSection(p), captionsSection(p)]), muteButton(p), fullscreenButton(p)),
+          group('tp-row', playButton(p), muteButton(p), timeDisplay(p), spacer(), settingsMenu(p, [speedSection(p), captionsSection(p)]), fullscreenButton(p)),
           timeSlider(p),
         ),
       ],

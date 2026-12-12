@@ -1,27 +1,46 @@
-/* Feed (unofficial, inspired): muted autoplay with an unmute pill, slim controls, progress at the very bottom. */
+/* Feed (unofficial): the player of a social feed. A rounded clip, muted
+   autoplay in view, one compact bar of white icons and a white progress line
+   at the very bottom edge. No logos, fonts or assets are copied. */
 .tp[data-skin='feed'] {
   --tp-font: system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif;
   --tp-control-size: 36px;
   --tp-icon-size: 20px;
-  --tp-slider-height: 3px;
-  --tp-slider-hover-height: 5px;
-  --tp-thumb-size: 11px;
-  --tp-surface: rgba(36, 37, 38, 0.95);
+  --tp-slider-height: 4px;
+  --tp-slider-hover-height: 6px;
+  --tp-thumb-size: 12px;
+  --tp-track: rgba(255, 255, 255, 0.28);
+  --tp-buffer: rgba(255, 255, 255, 0.45);
   --tp-thumb: #fff;
-  --tp-scrim: linear-gradient(to top, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.28) 50%, rgba(0, 0, 0, 0) 100%);
-  border-radius: 10px;
+  --tp-surface: rgba(36, 37, 38, 0.96);
+  --tp-hover: rgba(255, 255, 255, 0.14);
+  --tp-scrim: linear-gradient(to top, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.34) 42%, rgba(0, 0, 0, 0) 100%);
+  border-radius: 12px;
 }
-.tp[data-skin='feed'] .tp-controls { position: absolute; inset: auto 0 0 0; display: grid; gap: 0; padding: clamp(36px, 10cqw, 64px) 6px 2px; background: var(--tp-scrim); }
-.tp[data-skin='feed'] .tp-controls > .tp-time-slider { order: 2; margin: 0 6px; height: 16px; }
+.tp[data-skin='feed'] .tp-controls { position: absolute; inset: auto 0 0 0; display: grid; gap: 0; padding: clamp(40px, 10cqw, 68px) 4px 0; background: var(--tp-scrim); }
+.tp[data-skin='feed'] .tp-controls > .tp-row { height: 40px; padding: 0 4px; }
+.tp[data-skin='feed'] .tp-controls > .tp-time-slider { order: 2; margin: 0; height: 14px; }
+.tp[data-skin='feed'] .tp-time-slider .tp-slider-track { border-radius: 0; }
+.tp[data-skin='feed'] .tp-time-slider .tp-slider-fill { background: #fff; }
+.tp[data-skin='feed'] .tp-time-slider .tp-slider-thumb { display: none; }
 .tp[data-skin='feed'][data-muted-autoplay] .tp-controls { opacity: 0; visibility: hidden; }
-.tp[data-skin='feed'] .tp-feed-unmute { position: absolute; left: 12px; bottom: 12px; }
+.tp[data-skin='feed'] .tp-feed-unmute { position: absolute; left: 12px; bottom: 20px; }
 .tp[data-skin='feed'] .tp-unmute {
-  height: 32px; padding: 0 14px 0 10px; border-radius: 999px; --tp-icon-size: 18px;
-  background: rgba(0, 0, 0, 0.62); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  height: 34px; padding: 0 14px 0 10px; border-radius: 999px; --tp-icon-size: 18px;
+  background: rgba(0, 0, 0, 0.6); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.14); font-size: 13px;
 }
 .tp[data-skin='feed'] .tp-unmute:hover { background: rgba(0, 0, 0, 0.8); }
 .tp[data-skin='feed']:not([data-started]) .tp-controls .tp-time-slider { display: none; }
-.tp[data-skin='feed'] .tp-time-display { font-size: 12px; }
-.tp[data-skin='feed'] .tp-menu { border-radius: 10px; }
-.tp[data-skin='feed'] .tp-big-play { --tp-control-size: 64px; --tp-icon-size: 28px; }
+.tp[data-skin='feed'] .tp-time-display { padding: 0 6px; font-size: 12px; }
+.tp[data-skin='feed'] .tp-menu { border-radius: 12px; }
+.tp[data-skin='feed'] .tp-big-play {
+  width: 64px;
+  --tp-control-size: 64px;
+  --tp-icon-size: 28px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.5);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  box-shadow: none;
+}
+.tp[data-skin='feed'] .tp-big-play:hover { background: rgba(0, 0, 0, 0.68); box-shadow: none; }

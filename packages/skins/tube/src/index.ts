@@ -4,7 +4,7 @@
  * project is not affiliated with or endorsed by YouTube or Google LLC.
  */
 import {
-  button, captionsButton, createSkin, errorOverlay, fullscreenButton, gestureLayer, group, pipButton, playButton,
+  button, captionsButton, castButton, createSkin, errorOverlay, fullscreenButton, gestureLayer, group, pipButton, playButton,
   settingsMenu, spacer, spinner, timeDisplay, timeSlider, title, volumeControl, bigPlayButton,
 } from '@tomato-player/ui';
 import css from './style.css';
@@ -36,9 +36,9 @@ export const tube = createSkin<TubeOptions>({
       spinner(),
       bigPlayButton(p),
       errorOverlay(p),
-      group('tp-tube-top tp-autohide', title(p)),
+      group('tp-tube-top tp-autohide', title(p), spacer(), castButton(p)),
       group(
-        'tp-controls tp-autohide tp-hide-unstarted',
+        'tp-controls tp-autohide',
         timeSlider(p),
         group(
           'tp-row',

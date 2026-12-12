@@ -1,0 +1,8 @@
+# Default owner for everything in the repository.
+* @playlikeboy
+
+# Core engine, UI primitives and the release tooling need a maintainer review.
+/packages/core/        @playlikeboy
+/packages/ui/          @playlikeboy
+/.github/workflows/    @playlikeboy
+/scripts/              @playlikeboy
