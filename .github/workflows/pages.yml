@@ -37,7 +37,7 @@ jobs:
           NEXT_TELEMETRY_DISABLED: 1
       # Pull requests: downloadable preview of the whole site (Actions → run → Artifacts).
       - if: github.event_name == 'pull_request'
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: site-preview-pr-${{ github.event.number }}
           path: apps/website/out
