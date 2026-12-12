@@ -11,6 +11,7 @@ A tiny core, swappable skins, community plugins, HLS/DASH on demand, and first-c
 
 [![CI](https://github.com/playlikeboy/tomato-player/actions/workflows/ci.yml/badge.svg)](https://github.com/playlikeboy/tomato-player/actions/workflows/ci.yml)
 [![npm](https://img.shields.io/npm/v/tomato-player.svg)](https://www.npmjs.com/package/tomato-player)
+[![npm downloads](https://img.shields.io/npm/dm/tomato-player.svg)](https://www.npmjs.com/package/tomato-player)
 [![License: MIT](https://img.shields.io/badge/license-MIT-ef4444.svg)](LICENSE)
 ![core 5.7 KB gz](https://img.shields.io/badge/core-5.7%20KB%20gz-16a34a.svg)
 ![full player 15.7 KB gz](https://img.shields.io/badge/full%20player-15.7%20KB%20gz-16a34a.svg)
