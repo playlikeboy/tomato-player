@@ -7,7 +7,13 @@ import { stream } from '@tomato-player/skin-stream';
 import { tube } from '@tomato-player/skin-tube';
 import { feed } from '@tomato-player/skin-feed';
 import { campus } from '@tomato-player/skin-campus';
+import { glass } from '@tomato-player/skin-glass';
+import { neon } from '@tomato-player/skin-neon';
+import { brutal } from '@tomato-player/skin-brutal';
+import { retro } from '@tomato-player/skin-retro';
+import { float } from '@tomato-player/skin-float';
+import { campusloop } from '@tomato-player/skin-campusloop';
 
 /** Official skins by name — used by `<tomato-player skin="cinema">`. */
-export const skins = { minimal, cinema, studio, creator, learn, stream, tube, feed, campus } as const;
+export const skins = { minimal, cinema, studio, creator, learn, stream, tube, feed, campus, glass, neon, brutal, retro, float, campusloop } as const;
 export type SkinName = keyof typeof skins;

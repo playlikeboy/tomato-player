@@ -10,6 +10,12 @@ export { stream } from '@tomato-player/skin-stream';
 export { tube } from '@tomato-player/skin-tube';
 export { feed } from '@tomato-player/skin-feed';
 export { campus } from '@tomato-player/skin-campus';
+export { glass } from '@tomato-player/skin-glass';
+export { neon } from '@tomato-player/skin-neon';
+export { brutal } from '@tomato-player/skin-brutal';
+export { retro } from '@tomato-player/skin-retro';
+export { float } from '@tomato-player/skin-float';
+export { campusloop } from '@tomato-player/skin-campusloop';
 
 export { hotkeys } from '@tomato-player/plugin-hotkeys';
 export { gestures } from '@tomato-player/plugin-gestures';

@@ -5,7 +5,8 @@ import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 
 // Skins and the all-in-one bundle carry each skin's icon set (Phosphor, Tabler, Lucide, Heroicons, Material Symbols).
-const budget = { core: 6, ui: 11, skin: 5.5, plugin: 1.5, provider: 1.2, integration: 1, bundle: 45 }; // KB gzip
+// Bundle budget raised 45 → 50 KB in 0.2.0: six new skins (15 total) measure 47.74 KB gzip all-in.
+const budget = { core: 6, ui: 11, skin: 5.5, plugin: 1.5, provider: 1.2, integration: 1, bundle: 50 }; // KB gzip
 const roots = ['packages', 'packages/skins', 'packages/plugins', 'packages/providers', 'packages/integrations'];
 const rows = [];
 let failed = false;

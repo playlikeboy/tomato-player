@@ -1,7 +1,7 @@
 {
   "name": "tomato-player",
-  "version": "0.1.0",
-  "description": "Tomato Player — one player, a thousand possibilities. Batteries-included bundle: core, UI, every official skin and plugin, and the <tomato-player> web component.",
+  "version": "0.2.0",
+  "description": "Tomato Player \u2014 one player, a thousand possibilities. Batteries-included bundle: core, UI, every official skin and plugin, and the <tomato-player> web component.",
   "license": "MIT",
   "type": "module",
   "sideEffects": [
@@ -55,7 +55,13 @@
     "@tomato-player/plugin-playlist": "workspace:*",
     "@tomato-player/plugin-analytics": "workspace:*",
     "@tomato-player/plugin-media-session": "workspace:*",
-    "@tomato-player/plugin-persist": "workspace:*"
+    "@tomato-player/plugin-persist": "workspace:*",
+    "@tomato-player/skin-glass": "workspace:*",
+    "@tomato-player/skin-neon": "workspace:*",
+    "@tomato-player/skin-brutal": "workspace:*",
+    "@tomato-player/skin-retro": "workspace:*",
+    "@tomato-player/skin-float": "workspace:*",
+    "@tomato-player/skin-campusloop": "workspace:*"
   },
   "keywords": [
     "video",
@@ -84,5 +90,8 @@
   "publishConfig": {
     "access": "public"
   },
-  "author": "playlikeboy"
+  "author": "playlikeboy",
+  "funding": {
+    "url": "https://campusloop.space/"
+  }
 }

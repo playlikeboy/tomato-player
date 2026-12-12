@@ -89,9 +89,15 @@ importers:
       '@tomato-player/react':
         specifier: workspace:*
         version: link:../../packages/integrations/react
+      '@tomato-player/skin-brutal':
+        specifier: workspace:*
+        version: link:../../packages/skins/brutal
       '@tomato-player/skin-campus':
         specifier: workspace:*
         version: link:../../packages/skins/campus
+      '@tomato-player/skin-campusloop':
+        specifier: workspace:*
+        version: link:../../packages/skins/campusloop
       '@tomato-player/skin-cinema':
         specifier: workspace:*
         version: link:../../packages/skins/cinema
@@ -101,12 +107,24 @@ importers:
       '@tomato-player/skin-feed':
         specifier: workspace:*
         version: link:../../packages/skins/feed
+      '@tomato-player/skin-float':
+        specifier: workspace:*
+        version: link:../../packages/skins/float
+      '@tomato-player/skin-glass':
+        specifier: workspace:*
+        version: link:../../packages/skins/glass
       '@tomato-player/skin-learn':
         specifier: workspace:*
         version: link:../../packages/skins/learn
       '@tomato-player/skin-minimal':
         specifier: workspace:*
         version: link:../../packages/skins/minimal
+      '@tomato-player/skin-neon':
+        specifier: workspace:*
+        version: link:../../packages/skins/neon
+      '@tomato-player/skin-retro':
+        specifier: workspace:*
+        version: link:../../packages/skins/retro
       '@tomato-player/skin-stream':
         specifier: workspace:*
         version: link:../../packages/skins/stream
@@ -264,7 +282,25 @@ importers:
         specifier: ^1.6.0
         version: 1.7.4
 
+  packages/skins/brutal:
+    dependencies:
+      '@tomato-player/core':
+        specifier: workspace:*
+        version: link:../../core
+      '@tomato-player/ui':
+        specifier: workspace:*
+        version: link:../../ui
+
   packages/skins/campus:
+    dependencies:
+      '@tomato-player/core':
+        specifier: workspace:*
+        version: link:../../core
+      '@tomato-player/ui':
+        specifier: workspace:*
+        version: link:../../ui
+
+  packages/skins/campusloop:
     dependencies:
       '@tomato-player/core':
         specifier: workspace:*
@@ -300,6 +336,24 @@ importers:
         specifier: workspace:*
         version: link:../../ui
 
+  packages/skins/float:
+    dependencies:
+      '@tomato-player/core':
+        specifier: workspace:*
+        version: link:../../core
+      '@tomato-player/ui':
+        specifier: workspace:*
+        version: link:../../ui
+
+  packages/skins/glass:
+    dependencies:
+      '@tomato-player/core':
+        specifier: workspace:*
+        version: link:../../core
+      '@tomato-player/ui':
+        specifier: workspace:*
+        version: link:../../ui
+
   packages/skins/learn:
     dependencies:
       '@tomato-player/core':
@@ -310,6 +364,24 @@ importers:
         version: link:../../ui
 
   packages/skins/minimal:
+    dependencies:
+      '@tomato-player/core':
+        specifier: workspace:*
+        version: link:../../core
+      '@tomato-player/ui':
+        specifier: workspace:*
+        version: link:../../ui
+
+  packages/skins/neon:
+    dependencies:
+      '@tomato-player/core':
+        specifier: workspace:*
+        version: link:../../core
+      '@tomato-player/ui':
+        specifier: workspace:*
+        version: link:../../ui
+
+  packages/skins/retro:
     dependencies:
       '@tomato-player/core':
         specifier: workspace:*
@@ -377,9 +449,15 @@ importers:
       '@tomato-player/provider-hls':
         specifier: workspace:*
         version: link:../providers/hls
+      '@tomato-player/skin-brutal':
+        specifier: workspace:*
+        version: link:../skins/brutal
       '@tomato-player/skin-campus':
         specifier: workspace:*
         version: link:../skins/campus
+      '@tomato-player/skin-campusloop':
+        specifier: workspace:*
+        version: link:../skins/campusloop
       '@tomato-player/skin-cinema':
         specifier: workspace:*
         version: link:../skins/cinema
@@ -389,12 +467,24 @@ importers:
       '@tomato-player/skin-feed':
         specifier: workspace:*
         version: link:../skins/feed
+      '@tomato-player/skin-float':
+        specifier: workspace:*
+        version: link:../skins/float
+      '@tomato-player/skin-glass':
+        specifier: workspace:*
+        version: link:../skins/glass
       '@tomato-player/skin-learn':
         specifier: workspace:*
         version: link:../skins/learn
       '@tomato-player/skin-minimal':
         specifier: workspace:*
         version: link:../skins/minimal
+      '@tomato-player/skin-neon':
+        specifier: workspace:*
+        version: link:../skins/neon
+      '@tomato-player/skin-retro':
+        specifier: workspace:*
+        version: link:../skins/retro
       '@tomato-player/skin-stream':
         specifier: workspace:*
         version: link:../skins/stream

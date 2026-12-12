@@ -9,6 +9,12 @@ import { stream } from '../stream/src';
 import { tube } from '../tube/src';
 import { feed } from '../feed/src';
 import { campus } from '../campus/src';
+import { glass } from '../glass/src';
+import { neon } from '../neon/src';
+import { brutal } from '../brutal/src';
+import { retro } from '../retro/src';
+import { float } from '../float/src';
+import { campusloop } from '../campusloop/src';
 import { timecode } from '../studio/src';
 
 afterEach(() => {
@@ -25,6 +31,12 @@ const skins: [string, () => Skin][] = [
   ['tube', () => tube({ onNext() {}, onTheater() {} })],
   ['feed', () => feed()],
   ['campus', () => campus()],
+  ['glass', () => glass()],
+  ['neon', () => neon()],
+  ['brutal', () => brutal()],
+  ['retro', () => retro()],
+  ['float', () => float()],
+  ['campusloop', () => campusloop()],
 ];
 
 describe.each(skins)('skin %s', (name, make) => {

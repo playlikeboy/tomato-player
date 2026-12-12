@@ -1,0 +1,71 @@
+/* Glass: frosted translucent panel, specular edges and icy highlights. */
+.tp[data-skin='glass'] {
+  --tp-font: 'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --tp-fg: #ffffff;
+  --tp-muted-fg: rgba(255, 255, 255, 0.78);
+  --tp-surface: rgba(226, 246, 255, 0.16);
+  --tp-border: rgba(255, 255, 255, 0.38);
+  --tp-hover: rgba(255, 255, 255, 0.2);
+  --tp-track: rgba(255, 255, 255, 0.28);
+  --tp-buffer: rgba(255, 255, 255, 0.48);
+  --tp-thumb: #ffffff;
+  --tp-radius: 22px;
+  --tp-button-radius: 999px;
+  --tp-control-size: 42px;
+  --tp-icon-size: 21px;
+  --tp-slider-height: 5px;
+  --tp-slider-hover-height: 8px;
+  --tp-thumb-size: 15px;
+  --tp-icon-shadow: 0 1px 8px rgba(8, 47, 73, 0.45);
+  --tp-focus: 0 0 0 2px rgba(8, 47, 73, 0.85), 0 0 0 4px var(--tp-accent);
+  border-radius: 24px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.22), 0 28px 70px -28px rgba(8, 47, 73, 0.8);
+}
+.tp[data-skin='glass'] .tp-glass-title {
+  position: absolute;
+  top: clamp(12px, 2.4cqw, 22px);
+  left: clamp(12px, 2.4cqw, 22px);
+  max-width: min(72%, 560px);
+  padding: 9px 15px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24), rgba(255, 255, 255, 0.1));
+  -webkit-backdrop-filter: blur(22px) saturate(1.7);
+  backdrop-filter: blur(22px) saturate(1.7);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.55), inset 0 0 0 1px var(--tp-border), 0 14px 34px -16px rgba(8, 47, 73, 0.75);
+}
+.tp[data-skin='glass'] .tp-glass-title:has(.tp-title:empty) { display: none; }
+.tp[data-skin='glass'] .tp-title { font-size: 13px; font-weight: 650; letter-spacing: 0.01em; text-shadow: 0 1px 8px rgba(8, 47, 73, 0.45); }
+.tp[data-skin='glass'] .tp-controls {
+  position: absolute;
+  inset: auto clamp(10px, 2cqw, 18px) clamp(10px, 2cqw, 18px);
+  display: grid;
+  gap: 2px;
+  padding: 8px 12px 9px;
+  border-radius: 24px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.22), rgba(186, 230, 253, 0.12) 48%, rgba(255, 255, 255, 0.08));
+  -webkit-backdrop-filter: blur(26px) saturate(1.8);
+  backdrop-filter: blur(26px) saturate(1.8);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6), inset 0 0 0 1px var(--tp-border), 0 24px 54px -22px rgba(8, 47, 73, 0.85);
+}
+.tp[data-skin='glass'][data-playing][data-idle]:not([data-menu-open]) .tp-controls { transform: translateY(14px); }
+.tp[data-skin='glass'] .tp-glass-seek { display: flex; padding: 0 8px; }
+.tp[data-skin='glass'] .tp-slider-fill { background: linear-gradient(90deg, #ffffff, var(--tp-accent)); box-shadow: 0 0 14px rgba(103, 232, 249, 0.75); }
+.tp[data-skin='glass'] .tp-slider-thumb { box-shadow: 0 2px 10px rgba(8, 47, 73, 0.45), inset 0 0 0 2px rgba(103, 232, 249, 0.75); }
+.tp[data-skin='glass'] .tp-button:hover { background: var(--tp-hover); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28); }
+.tp[data-skin='glass'] .tp-button[aria-pressed='true'] { color: var(--tp-accent); }
+.tp[data-skin='glass'] .tp-time-display { text-shadow: 0 1px 8px rgba(8, 47, 73, 0.5); }
+.tp[data-skin='glass'] .tp-big-play {
+  --tp-control-size: 88px;
+  --tp-icon-size: 32px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.34), rgba(125, 211, 252, 0.16));
+  -webkit-backdrop-filter: blur(24px) saturate(1.8);
+  backdrop-filter: blur(24px) saturate(1.8);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.7), inset 0 0 0 1px rgba(255, 255, 255, 0.48), 0 24px 54px -18px rgba(8, 47, 73, 0.85);
+}
+.tp[data-skin='glass'] .tp-big-play:hover { background: linear-gradient(145deg, rgba(255, 255, 255, 0.46), rgba(103, 232, 249, 0.3)); }
+.tp[data-skin='glass'] .tp-menu { border-radius: 20px; background: rgba(15, 42, 67, 0.58); }
+.tp[data-skin='glass'] .tp-menu-item { border-radius: 14px; }
+.tp[data-skin='glass'] .tp-caption-text { border-radius: 14px; background: rgba(15, 42, 67, 0.5); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.28); }
+.tp[data-skin='glass'][data-size='sm'] .tp-pip { display: none; }
+.tp[data-skin='glass'] [data-tp-icon='play'] svg { fill: currentColor; }
+.tp[data-skin='glass'] [data-tp-icon='pause'] svg { fill: currentColor; }

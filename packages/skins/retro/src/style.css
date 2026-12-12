@@ -1,0 +1,90 @@
+/* Retro: warm analog plastic, scanlines, chunky transport controls and OSD type. */
+.tp[data-skin='retro'] {
+  --tp-retro-cream: #f4e3c1;
+  --tp-retro-brown: #2b1d16;
+  --tp-font: 'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --tp-fg: var(--tp-retro-cream);
+  --tp-muted-fg: rgba(244, 227, 193, 0.72);
+  --tp-bg: #160f0b;
+  --tp-surface: rgba(43, 29, 22, 0.94);
+  --tp-border: rgba(244, 227, 193, 0.34);
+  --tp-hover: rgba(255, 159, 28, 0.18);
+  --tp-track: rgba(244, 227, 193, 0.28);
+  --tp-buffer: rgba(244, 227, 193, 0.48);
+  --tp-thumb: var(--tp-retro-cream);
+  --tp-radius: 18px;
+  --tp-button-radius: 12px;
+  --tp-control-size: 44px;
+  --tp-icon-size: 22px;
+  --tp-slider-height: 8px;
+  --tp-slider-hover-height: 10px;
+  --tp-thumb-size: 18px;
+  --tp-icon-shadow: 1px 1px 0 rgba(0, 0, 0, 0.55);
+  --tp-focus: 0 0 0 2px var(--tp-retro-brown), 0 0 0 4px var(--tp-accent);
+  border-radius: 22px;
+  box-shadow: inset 0 0 0 2px rgba(244, 227, 193, 0.22), inset 0 0 90px rgba(43, 29, 22, 0.62), 0 28px 64px -28px rgba(0, 0, 0, 0.9);
+}
+.tp[data-skin='retro'] .tp-retro-scanlines {
+  position: absolute;
+  inset: 0;
+  pointer-events: none !important;
+  background:
+    repeating-linear-gradient(to bottom, rgba(22, 15, 11, 0.16) 0 1px, transparent 1px 4px),
+    radial-gradient(ellipse at center, transparent 52%, rgba(22, 15, 11, 0.5) 100%),
+    linear-gradient(100deg, rgba(255, 159, 28, 0.08), transparent 34%, rgba(0, 180, 216, 0.07) 72%, transparent);
+  mix-blend-mode: multiply;
+}
+.tp[data-skin='retro'] .tp-retro-osd {
+  position: absolute;
+  top: clamp(14px, 3cqw, 28px);
+  left: clamp(16px, 3.4cqw, 34px);
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  max-width: calc(100% - 68px);
+  color: #b7f7c5;
+  text-shadow: 2px 0 rgba(255, 70, 85, 0.55), -2px 0 rgba(0, 180, 216, 0.5), 0 2px 8px rgba(0, 0, 0, 0.8);
+}
+.tp[data-skin='retro'] .tp-retro-osd-label { font-size: clamp(15px, 2.4cqw, 24px); font-weight: 700; letter-spacing: 0.18em; }
+.tp[data-skin='retro'] .tp-retro-osd-label::before { content: '▶'; margin-right: 0.55em; color: var(--tp-accent); }
+.tp[data-skin='retro'] .tp-title { font-size: clamp(13px, 2cqw, 19px); font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; text-shadow: inherit; }
+.tp[data-skin='retro'] .tp-title:empty { display: none; }
+.tp[data-skin='retro'] .tp-controls {
+  position: absolute;
+  inset: auto clamp(10px, 2cqw, 18px) clamp(10px, 2cqw, 18px);
+  display: grid;
+  gap: 4px;
+  padding: 10px 14px 11px;
+  border: 2px solid rgba(244, 227, 193, 0.42);
+  border-radius: 20px;
+  background: linear-gradient(180deg, rgba(74, 48, 32, 0.94), rgba(43, 29, 22, 0.97));
+  box-shadow: inset 0 2px 0 rgba(244, 227, 193, 0.2), inset 0 -8px 18px rgba(0, 0, 0, 0.35), 0 20px 44px -20px rgba(0, 0, 0, 0.9);
+}
+.tp[data-skin='retro'][data-playing][data-idle]:not([data-menu-open]) .tp-controls { transform: translateY(14px); }
+.tp[data-skin='retro'] .tp-retro-seek { display: flex; padding: 0 7px; }
+.tp[data-skin='retro'] .tp-slider-track { border: 1px solid rgba(244, 227, 193, 0.34); box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.65); }
+.tp[data-skin='retro'] .tp-slider-fill { background: linear-gradient(90deg, #ff6b35, var(--tp-accent), #ffd166); box-shadow: 0 0 12px rgba(255, 159, 28, 0.55); }
+.tp[data-skin='retro'] .tp-slider-thumb { border: 2px solid var(--tp-retro-brown); box-shadow: 0 3px 0 rgba(0, 0, 0, 0.55), inset 0 1px 0 #ffffff; transform: scale(1); }
+.tp[data-skin='retro'] .tp-button { border: 1px solid transparent; }
+.tp[data-skin='retro'] .tp-button:hover { border-color: rgba(244, 227, 193, 0.42); background: var(--tp-hover); box-shadow: inset 0 1px 0 rgba(244, 227, 193, 0.24), 0 3px 0 rgba(0, 0, 0, 0.45); }
+.tp[data-skin='retro'] .tp-button:active { transform: translateY(2px) scale(0.98); box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.55); }
+.tp[data-skin='retro'] .tp-button[aria-pressed='true'] { color: var(--tp-accent); }
+.tp[data-skin='retro'] .tp-time-display { padding: 5px 9px; border: 1px solid rgba(183, 247, 197, 0.38); border-radius: 6px; background: rgba(10, 24, 16, 0.78); color: #b7f7c5; font-weight: 700; text-shadow: 0 0 8px rgba(183, 247, 197, 0.65); }
+.tp[data-skin='retro'] .tp-big-play {
+  --tp-control-size: 92px;
+  --tp-icon-size: 34px;
+  border: 3px solid var(--tp-retro-brown);
+  background: radial-gradient(circle at 35% 28%, #fff8e6, var(--tp-retro-cream) 58%, #dfc391);
+  color: var(--tp-retro-brown);
+  box-shadow: 0 8px 0 rgba(0, 0, 0, 0.55), 0 24px 48px -18px rgba(0, 0, 0, 0.9), inset 0 2px 0 #ffffff;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.tp[data-skin='retro'] .tp-big-play:hover { background: radial-gradient(circle at 35% 28%, #ffe8b3, var(--tp-accent) 62%, #e07b00); color: var(--tp-retro-brown); }
+.tp[data-skin='retro'] .tp-menu { border: 2px solid rgba(244, 227, 193, 0.42); border-radius: 16px; background: var(--tp-surface); }
+.tp[data-skin='retro'] .tp-menu-item { border-radius: 10px; }
+.tp[data-skin='retro'] .tp-caption-text { border: 1px solid rgba(244, 227, 193, 0.5); border-radius: 4px; background: rgba(22, 15, 11, 0.88); color: var(--tp-retro-cream); font-weight: 700; text-shadow: 1px 0 rgba(255, 70, 85, 0.55), -1px 0 rgba(0, 180, 216, 0.5); }
+.tp[data-skin='retro'] .tp-spinner-ring { border-color: rgba(244, 227, 193, 0.28); border-top-color: var(--tp-accent); }
+.tp[data-skin='retro'][data-size='sm'] .tp-seek { display: none; }
+.tp[data-skin='retro'] [data-tp-icon='play'] svg { fill: currentColor; }
+.tp[data-skin='retro'] [data-tp-icon='pause'] svg { fill: currentColor; }
