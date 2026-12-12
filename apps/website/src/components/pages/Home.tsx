@@ -176,7 +176,7 @@ export function Home({ stats }: { stats: HomeStats }) {
           </Heading>
           <Text color="secondary" as="p" textWrap="pretty">
             Skins change the interface, never the engine. Streaming, captions and accessibility work the same in all
-            nine, and in the one you write next.
+            fifteen, and in the one you write next.
           </Text>
           <HStack gap={2} wrap="wrap">
             <Button label="Architecture" href="/docs/concepts/architecture/" />

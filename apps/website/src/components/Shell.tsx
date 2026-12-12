@@ -94,10 +94,14 @@ export function Shell({ children, docSections }: { children: ReactNode; docSecti
           sideNav={pathname.startsWith('/docs') ? <DocsNav sections={docSections} pathname={pathname} /> : undefined}
         >
           <HStack gap={2} vAlign="center" hAlign="center" wrap="wrap" paddingInline={4} paddingBlock={2}>
-            <Text weight="semibold">🍅 v0.1.0 is live on npm</Text>
+            <Text weight="semibold">🍅 v0.2.0: six new skins are live on npm</Text>
             <Text color="secondary">npm install tomato-player</Text>
             <ALink href="https://www.npmjs.com/package/tomato-player" isExternalLink>
               View on npm
+            </ALink>
+            <Text color="secondary">Sponsored by</Text>
+            <ALink href="https://campusloop.space/" isExternalLink>
+              CampusLoop
             </ALink>
           </HStack>
           <Divider />
@@ -163,6 +167,13 @@ function Footer() {
             </Heading>
           </HStack>
           <Text color="secondary">{SITE.tagline}. MIT licensed, built in the open.</Text>
+          <Text color="secondary">
+            Sponsored by{' '}
+            <ALink href="https://campusloop.space/" isExternalLink>
+              CampusLoop
+            </ALink>{' '}
+            — a verified-students campus community with an Academic Vault, streaks and Loop Points.
+          </Text>
         </VStack>
         {FOOTER.map((col) => (
           <VStack key={col.title} gap={2} as="nav" aria-label={col.title}>

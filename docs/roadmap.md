@@ -6,7 +6,7 @@ Priorities come from the [research collection](./research/README.md). P0 items s
 
 - [x] Core engine: store, typed events, providers, skins, plugins, i18n, SSR-safe, AbortSignal lifecycle
 - [x] UI primitives, base CSS, design tokens, container-query responsive layout
-- [x] 9 skins: Minimal, Cinema, Studio, Creator, Learn, Campus, plus the unofficial Stream, Tube and Feed
+- [x] 15 skins: Minimal, Cinema, Studio, Creator, Learn, Campus, Glass, Neon, Brutal, Retro, Float, CampusLoop, plus the unofficial Stream, Tube and Feed
 - [x] 8 plugins: hotkeys, gestures, chapters, thumbnails, playlist, analytics, media session, persist
 - [x] HLS (hls.js) and DASH (dash.js) providers, lazy-loaded
 - [x] React, Vue and Svelte bindings, `<tomato-player>` web component, CDN/IIFE build

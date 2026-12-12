@@ -4,7 +4,7 @@ export const SITE = {
   name: 'Tomato Player',
   tagline: 'The modular web video player',
   description:
-    'Tomato Player is an open-source, MIT-licensed HTML5 video player for the web: an under-6 KB core, 9 swappable skins, HLS and DASH streaming, captions, chapters, playlists, analytics and React, Vue and Svelte bindings.',
+    'Tomato Player is an open-source, MIT-licensed HTML5 video player for the web: an under-6 KB core, 15 swappable skins, HLS and DASH streaming, captions, chapters, playlists, analytics and React, Vue and Svelte bindings.',
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://playlikeboy.github.io/tomato-player').replace(/\/$/, ''),
   repo: 'https://github.com/playlikeboy/tomato-player',
   author: { name: 'playlikeboy', url: 'https://github.com/playlikeboy' },
@@ -41,7 +41,22 @@ export const MEDIA = {
   credit: 'Big Buck Bunny © Blender Foundation, CC BY 3.0, via Wikimedia Commons. HLS test stream by Mux, DASH by Akamai.',
 };
 
-export type SkinSlug = 'minimal' | 'cinema' | 'studio' | 'creator' | 'learn' | 'campus' | 'stream' | 'tube' | 'feed';
+export type SkinSlug =
+  | 'minimal'
+  | 'cinema'
+  | 'studio'
+  | 'creator'
+  | 'learn'
+  | 'campus'
+  | 'stream'
+  | 'tube'
+  | 'feed'
+  | 'glass'
+  | 'neon'
+  | 'brutal'
+  | 'retro'
+  | 'float'
+  | 'campusloop';
 
 export interface SkinInfo {
   slug: SkinSlug;
@@ -192,6 +207,99 @@ export const SKINS: SkinInfo[] = [
     features: ['Autoplay in view', 'Tap to unmute', 'White progress line'],
     bestFor: 'Feeds, timelines and short-form video lists.',
     unofficial: true,
+  },
+  {
+    slug: 'glass',
+    name: 'Glass',
+    summary: 'Frosted glassmorphism panel with specular edges and icy highlights.',
+    description:
+      'Glass is a frosted glassmorphism skin: a translucent floating control panel with backdrop blur, specular borders, an icy gradient progress bar and a frosted title chip. It feels light over bright, colourful video.',
+    accent: '#67e8f9',
+    factory: 'glass()',
+    options: [
+      { name: 'title', type: 'boolean', description: 'Show the frosted title chip (default true).' },
+      { name: 'pip', type: 'boolean', description: 'Show the picture-in-picture button (default true).' },
+      { name: 'settings', type: 'boolean', description: 'Show the settings menu (default true).' },
+    ],
+    features: ['Backdrop blur', 'Specular borders', 'Frosted title chip', 'Icy gradient progress'],
+    bestFor: 'Premium product pages, travel, lifestyle and bright editorial video.',
+  },
+  {
+    slug: 'neon',
+    name: 'Neon',
+    summary: 'Dark synthwave chrome with glowing progress and a grid horizon.',
+    description:
+      'Neon is a dark synthwave skin: deep-space chrome, a perspective grid and scanline atmosphere, uppercase glowing title and cyan-to-magenta progress that lights up the control bar.',
+    accent: '#00f5d4',
+    factory: 'neon()',
+    options: [
+      { name: 'seekStep', type: 'number', description: 'Seconds for the rewind/forward buttons (default 10).' },
+      { name: 'atmosphere', type: 'boolean', description: 'Show the grid and scanline atmosphere (default true).' },
+    ],
+    features: ['Glowing progress', 'Synthwave grid', 'Scanlines', 'Skip buttons'],
+    bestFor: 'Gaming, music, esports, synthwave and night-mode brands.',
+  },
+  {
+    slug: 'brutal',
+    name: 'Brutal',
+    summary: 'Neo-brutalist cream panels, black borders and hard offset shadows.',
+    description:
+      'Brutal is a neo-brutalist skin with zero blur: cream panels, chunky black borders, hard offset shadows, a rotated sticker label and striped orange progress. Loud, flat and unmistakable.',
+    accent: '#ff4d00',
+    factory: 'brutal()',
+    options: [
+      { name: 'label', type: 'string', description: 'Sticker label above the title (default "PLAY").' },
+      { name: 'settings', type: 'boolean', description: 'Show the settings menu (default true).' },
+    ],
+    features: ['Hard shadows', 'Sticker label', 'Striped progress', 'Square controls'],
+    bestFor: 'Indie products, zines, festivals and brands that refuse to blend in.',
+  },
+  {
+    slug: 'retro',
+    name: 'Retro',
+    summary: 'Warm VHS surfaces, scanlines, chunky controls and a green OSD.',
+    description:
+      'Retro is a VHS/CRT-inspired skin: warm analog plastic panels, scanlines and vignette, chunky transport controls, styled captions and a green on-screen-display readout with chromatic fringing.',
+    accent: '#ff9f1c',
+    factory: 'retro()',
+    options: [
+      { name: 'osdLabel', type: 'string', description: 'On-screen-display label (default "PLAY").' },
+      { name: 'scanlines', type: 'boolean', description: 'Show scanlines and vignette (default true).' },
+      { name: 'seekStep', type: 'number', description: 'Seconds for the rewind/forward buttons (default 10).' },
+    ],
+    features: ['Scanlines', 'OSD readout', 'Chunky controls', 'Styled captions'],
+    bestFor: 'Archives, nostalgia projects, music videos and retro games.',
+  },
+  {
+    slug: 'float',
+    name: 'Float',
+    summary: 'Ultra-minimal detached pill with springy micro-interactions.',
+    description:
+      'Float is an ultra-minimal floating pill: quiet white monochrome chrome, one centred row of controls, generous whitespace and springy hover and press motion. The current streaming-app minimalism, without the clutter.',
+    accent: '#111827',
+    factory: 'float()',
+    options: [
+      { name: 'pip', type: 'boolean', description: 'Show the picture-in-picture button (default true).' },
+      { name: 'settings', type: 'boolean', description: 'Show the settings menu (default true).' },
+    ],
+    features: ['Detached pill', 'Monochrome chrome', 'Springy motion', 'No title clutter'],
+    bestFor: 'SaaS, portfolios, docs and calm product video.',
+  },
+  {
+    slug: 'campusloop',
+    name: 'CampusLoop',
+    summary: 'Violet and cream pill chrome with bold badges and purple sliders.',
+    description:
+      'CampusLoop is the sponsor theme: saturated violet, warm cream pill controls, bold rounded badges and purple progress and volume sliders, inspired by CampusLoop, the verified-students campus community. Colours and shapes only — no logo or assets.',
+    accent: '#6d28f5',
+    factory: 'campusloop()',
+    options: [
+      { name: 'badge', type: 'string', description: 'Violet badge label (default "CampusLoop").' },
+      { name: 'title', type: 'boolean', description: 'Show the title beside the badge (default true).' },
+      { name: 'settings', type: 'boolean', description: 'Show the settings menu (default true).' },
+    ],
+    features: ['Violet pill chrome', 'Bold badge', 'Purple sliders', 'Speed button'],
+    bestFor: 'Student communities, campus products and playful social video.',
   },
 ];
 

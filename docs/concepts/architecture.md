@@ -14,7 +14,7 @@
 ┌──────▼──────────┐           ┌────────▼─────────┐            ┌────────▼──────────┐
 │ native (always) │           │ @tomato-player/ui │            │ hotkeys, chapters, │
 │ hls  → hls.js   │ lazy      │ primitives + base │            │ thumbnails, …      │
-│ dash → dash.js  │ import()  │ CSS → 9 skins     │            │ provide()/inject() │
+│ dash → dash.js  │ import()  │ CSS → 15 skins     │            │ provide()/inject() │
 └─────────────────┘           └──────────────────┘            └────────────────────┘
 ```
 

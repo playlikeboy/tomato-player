@@ -10,7 +10,7 @@ https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/
 
 ## Option 1: one script, everything included
 
-`tomato-player.global.js` contains the core, the UI primitives, all nine skins, all eight plugins and the `<tomato-player>` element. It exposes a global `TomatoPlayer` and registers the element.
+`tomato-player.global.js` contains the core, the UI primitives, all fifteen skins, all eight plugins and the `<tomato-player>` element. It exposes a global `TomatoPlayer` and registers the element.
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/tomato-player.global.js"></script>

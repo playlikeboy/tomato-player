@@ -42,7 +42,7 @@
           "file": "docs/guides/skins.md",
           "title": "Skins",
           "metaTitle": "Video player skins and theming",
-          "description": "Tomato Player ships nine swappable skins. Pick one, pass its options, theme it with --tp-* design tokens and CSS state attributes, or switch it at runtime."
+          "description": "Tomato Player ships fifteen swappable skins. Pick one, pass its options, theme it with --tp-* design tokens and CSS state attributes, or switch it at runtime."
         },
         {
           "slug": "guides/plugins",
@@ -155,7 +155,7 @@
           "file": "CHANGELOG.md",
           "title": "Changelog",
           "metaTitle": "Changelog",
-          "description": "Release notes for Tomato Player. Version 0.1.0 is the first public release: core engine, UI primitives, nine skins, eight plugins, HLS and DASH, bindings."
+          "description": "Release notes for Tomato Player. Version 0.2.0 adds six skins (Glass, Neon, Brutal, Retro, Float, CampusLoop) for fifteen total across 31 packages."
         },
         {
           "slug": "contributing",

@@ -20,7 +20,7 @@ A tiny core, swappable skins, community plugins, HLS/DASH on demand, and first-c
 
 **[🌐 Website](https://playlikeboy.github.io/tomato-player/)** · **[▶ Skin gallery](https://playlikeboy.github.io/tomato-player/skins/)** · **[🎬 Demos](https://playlikeboy.github.io/tomato-player/demos/)** · **[🧪 Playground](https://playlikeboy.github.io/tomato-player/playground/)** · [📚 Docs](https://playlikeboy.github.io/tomato-player/docs/) · [Research](https://playlikeboy.github.io/tomato-player/docs/research/) · [llms.txt](https://playlikeboy.github.io/tomato-player/llms.txt)
 
-<img src=".github/assets/skins.png" alt="The nine Tomato Player skins: Minimal, Cinema, Studio, Creator, Learn, Campus, Stream, Tube and Feed" />
+<img src=".github/assets/skins.png" alt="The fifteen Tomato Player skins: Minimal, Cinema, Studio, Creator, Learn, Campus, Stream, Tube, Feed, Glass, Neon, Brutal, Retro, Float and CampusLoop" />
 
 </div>
 
@@ -42,7 +42,7 @@ Picking a web video player usually means choosing between **a heavy all-in-one**
 
 ## Quick start
 
-All 25 packages are on npm: the [`tomato-player`](https://www.npmjs.com/package/tomato-player) bundle and the [`@tomato-player/*`](https://www.npmjs.com/org/tomato-player) scope. Install just the pieces you need:
+All 31 packages are on npm: the [`tomato-player`](https://www.npmjs.com/package/tomato-player) bundle and the [`@tomato-player/*`](https://www.npmjs.com/org/tomato-player) scope. Install just the pieces you need:
 
 ```sh
 npm i @tomato-player/core @tomato-player/skin-minimal
@@ -78,7 +78,7 @@ player.on('ended', () => console.log('🍅 done'));
 </tomato-player>
 ```
 
-Also on unpkg (`https://unpkg.com/tomato-player`) and as browser ESM (`https://esm.sh/tomato-player`). The all-in CDN build ships **every skin and plugin in about 26 KB gz**.
+Also on unpkg (`https://unpkg.com/tomato-player`) and as browser ESM (`https://esm.sh/tomato-player`). The all-in CDN build ships **every skin and plugin in about 48 KB gz**.
 
 ### React · Vue · Svelte
 
@@ -112,7 +112,7 @@ Adaptive quality, audio tracks, live/DVR and error recovery are built in. DASH w
 
 ## Skins
 
-Every skin is its own package (0.6–2.7 KB gz), is themeable with tokens, and can be swapped at runtime.
+Every skin is its own package (0.6–4.9 KB gz), is themeable with tokens, and can be swapped at runtime.
 
 | | Skin | Built for |
 | --- | --- | --- |
@@ -125,12 +125,18 @@ Every skin is its own package (0.6–2.7 KB gz), is themeable with tokens, and c
 | <img src=".github/assets/skin-stream.png" width="180" alt="" /> | **Stream** *(unofficial)*<br/>`@tomato-player/skin-stream` | Streaming-service patterns, next-episode flow |
 | <img src=".github/assets/skin-tube.png" width="180" alt="" /> | **Tube** *(unofficial)*<br/>`@tomato-player/skin-tube` | YouTube-style layout: red progress line, white icons, theater mode |
 | <img src=".github/assets/skin-feed.png" width="180" alt="" /> | **Feed** *(unofficial)*<br/>`@tomato-player/skin-feed` | Facebook Watch-style layout: muted autoplay in view, white progress |
+| <img src=".github/assets/skin-glass.png" width="180" alt="" /> | **Glass**<br/>`@tomato-player/skin-glass` | Frosted glassmorphism: translucent panel, specular edges, icy highlights |
+| <img src=".github/assets/skin-neon.png" width="180" alt="" /> | **Neon**<br/>`@tomato-player/skin-neon` | Dark synthwave: glowing progress, grid horizon, scanlines |
+| <img src=".github/assets/skin-brutal.png" width="180" alt="" /> | **Brutal**<br/>`@tomato-player/skin-brutal` | Neo-brutalism: cream panels, black borders, hard shadows, zero blur |
+| <img src=".github/assets/skin-retro.png" width="180" alt="" /> | **Retro**<br/>`@tomato-player/skin-retro` | VHS/CRT warmth: scanlines, chunky controls, green OSD |
+| <img src=".github/assets/skin-float.png" width="180" alt="" /> | **Float**<br/>`@tomato-player/skin-float` | Ultra-minimal detached pill, monochrome chrome, springy motion |
+| <img src=".github/assets/skin-campusloop.png" width="180" alt="" /> | **CampusLoop**<br/>`@tomato-player/skin-campusloop` | Sponsor theme: violet + cream pill chrome, bold badges, purple sliders |
 
 ```ts
 cinema({ eyebrow: 'Original', tokens: { accent: '#38bdf8', radius: '0px' } });
 ```
 
-> **Want to build skin #10?** Run `pnpm new skin <name>`. See [Create a skin](docs/guides/create-a-skin.md). The long-term goal is a searchable gallery of 1,000+ community skins.
+> **Want to build skin #16?** Run `pnpm new skin <name>`. See [Create a skin](docs/guides/create-a-skin.md). The long-term goal is a searchable gallery of 1,000+ community skins.
 
 ## Plugins
 
@@ -208,6 +214,12 @@ pnpm new skin aurora "My first skin"
 ```
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md). Every package is validated automatically (naming, exports, scoped CSS, peer-only engines, size budget), so reviews stay focused on design and behavior.
+
+## Sponsored by CampusLoop
+
+<a href="https://campusloop.space/"><img src="https://campusloop.space/logo.png" width="72" alt="CampusLoop logo" /></a>
+
+Tomato Player is sponsored by **[CampusLoop](https://campusloop.space/)** — a verified-students campus community with an Academic Vault, streaks and Loop Points. The violet-and-cream [CampusLoop skin](packages/skins/campusloop) is its theme.
 
 ## Credits and license
 

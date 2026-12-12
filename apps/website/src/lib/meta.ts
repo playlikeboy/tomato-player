@@ -12,7 +12,7 @@ export const PAGE_META = {
   home: {
     title: 'Tomato Player: open-source web video player with skins',
     description:
-      'Tomato Player is a free, MIT-licensed web video player: a core under 6 KB gzip, 9 swappable skins, HLS and DASH, captions, plugins, React, Vue and Svelte.',
+      'Tomato Player is a free, MIT-licensed web video player: a core under 6 KB gzip, 15 swappable skins, HLS and DASH, captions, plugins, React, Vue and Svelte.',
   },
   docs: {
     title: 'Documentation',
@@ -22,7 +22,7 @@ export const PAGE_META = {
   skins: {
     title: 'Video player skins gallery',
     description:
-      'Nine live Tomato Player skins you can switch at runtime: Minimal, Cinema, Studio, Creator, Learn, Campus and three unofficial ones. Theme each, copy the code.',
+      'Fifteen live Tomato Player skins you can switch at runtime, from Minimal and Cinema to Glass, Neon, Brutal, Retro, Float and CampusLoop. Theme each, copy the code.',
   },
   plugins: {
     title: 'Video player plugins',
@@ -37,12 +37,12 @@ export const PAGE_META = {
   packages: {
     title: 'Packages and bundle sizes',
     description:
-      'Every Tomato Player package with its purpose and measured gzip size: core, UI primitives, 9 skins, 8 plugins, HLS and DASH providers, bindings and CDN bundle.',
+      'Every Tomato Player package with its purpose and measured gzip size: core, UI primitives, 15 skins, 8 plugins, HLS and DASH providers, bindings and CDN bundle.',
   },
   playground: {
     title: 'Video player playground',
     description:
-      'Configure Tomato Player in the browser: switch between 9 skins, WebM, HLS and DASH sources, accent colors and plugins, watch the event log and copy the code.',
+      'Configure Tomato Player in the browser: switch between 15 skins, WebM, HLS and DASH sources, accent colors and plugins, watch the event log and copy the code.',
   },
 } satisfies Record<string, RouteMeta>;
 
@@ -91,6 +91,36 @@ export const SKIN_META: Record<SkinSlug, RouteMeta> = {
     title: 'Feed skin: muted autoplay for social feeds',
     description:
       'Feed is an unofficial Tomato Player skin for social feeds: muted autoplay when scrolled into view, tap to unmute and a compact bar. No third-party assets.',
+  },
+  glass: {
+    title: 'Glass skin: frosted glassmorphism player',
+    description:
+      'Glass is a frosted glassmorphism Tomato Player skin: translucent floating panel, backdrop blur, specular borders, frosted title chip and icy progress.',
+  },
+  neon: {
+    title: 'Neon skin: synthwave video player',
+    description:
+      'Neon is a dark synthwave Tomato Player skin with glowing cyan and magenta progress, a perspective grid, scanlines and an uppercase neon title.',
+  },
+  brutal: {
+    title: 'Brutal skin: neo-brutalist player',
+    description:
+      'Brutal is a neo-brutalist Tomato Player skin: cream panels, chunky black borders, hard offset shadows, sticker label and striped progress. Zero blur.',
+  },
+  retro: {
+    title: 'Retro skin: VHS and CRT player',
+    description:
+      'Retro is a VHS and CRT-inspired Tomato Player skin with scanlines, warm analog panels, chunky transport controls and a green OSD readout.',
+  },
+  float: {
+    title: 'Float skin: minimal floating pill',
+    description:
+      'Float is an ultra-minimal Tomato Player skin: a detached white pill, quiet monochrome chrome, generous whitespace and springy micro-interactions.',
+  },
+  campusloop: {
+    title: 'CampusLoop skin: violet pill player',
+    description:
+      'CampusLoop is the sponsor-theme Tomato Player skin: saturated violet, warm cream pill chrome, bold rounded badges and purple progress and volume sliders.',
   },
 };
 

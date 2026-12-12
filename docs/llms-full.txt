@@ -4,19 +4,19 @@
 
 ## About
 
-- What it is: a free, open-source web video player for websites and web apps. One dependency-free engine runs many complete, swappable interfaces ("skins"): nine today, switchable at runtime and themed with `--tp-*` CSS design tokens.
+- What it is: a free, open-source web video player for websites and web apps. One dependency-free engine runs many complete, swappable interfaces ("skins"): fifteen today, switchable at runtime and themed with `--tp-*` CSS design tokens.
 - Who it is for: media, OTT and learning-platform teams shipping their own player, and frontend developers adding video to React, Vue or Svelte apps.
 - License: MIT. Copyright (c) 2026 Tomato Player contributors. Maintained by playlikeboy (https://github.com/playlikeboy).
 - Source code: https://github.com/playlikeboy/tomato-player
 - Website and docs: https://playlikeboy.github.io/tomato-player/
-- Status: version 0.1.0, the first public release (2026-12-12), published on npm as `tomato-player` and the `@tomato-player/*` scope (25 packages). Install with `npm i tomato-player` or pick individual packages such as `@tomato-player/core`.
-- Skins: Minimal (default), Cinema, Studio, Creator, Learn, Campus, and the unofficial, platform-inspired Stream, Tube and Feed. The unofficial skins use no third-party logos, fonts or assets and imply no affiliation.
+- Status: version 0.2.0 (2026-12-12), published on npm as `tomato-player` and the `@tomato-player/*` scope (31 packages). Sponsored by CampusLoop (https://campusloop.space/). Install with `npm i tomato-player` or pick individual packages such as `@tomato-player/core`.
+- Skins: Minimal (default), Cinema, Studio, Creator, Learn, Campus, Glass, Neon, Brutal, Retro, Float, CampusLoop (sponsor theme), and the unofficial, platform-inspired Stream, Tube and Feed. The unofficial skins use no third-party logos, fonts or assets and imply no affiliation.
 - Accessibility: every official skin targets WCAG 2.2 AA (labelled buttons and sliders, visible focus, captions, keyboard shortcuts, reduced-motion support).
 - There are no published benchmarks, download counts or customer case studies.
 
 Key facts for code generation:
 - Create a player: `createPlayer(targetSelectorOrElement, { src, skin: minimal(), plugins: [hotkeys()], providers: [hls()] })` from `@tomato-player/core`.
-- Skins are factories from `@tomato-player/skin-<name>`: minimal, cinema, studio, creator, learn, campus, stream, tube, feed. Call them: `skin: cinema()`.
+- Skins are factories from `@tomato-player/skin-<name>`: minimal, cinema, studio, creator, learn, campus, stream, tube, feed, glass, neon, brutal, retro, float, campusloop. Call them: `skin: cinema()`.
 - Theme with tokens: `cinema({ tokens: { accent: '#38bdf8' } })` or `createPlayer(el, { tokens: { accent: '#38bdf8' } })` sets `--tp-accent` inline on the player root.
 - Custom skins: `createSkin({ name, css, tokens, build(player, root, options) { return [controls] } })` from `@tomato-player/ui`, composed from primitives such as `playButton`, `timeSlider`, `settingsMenu`, `group`, `spacer`. Scope every CSS selector to `.tp[data-skin='<name>']`.
 - Plugins are factories from `@tomato-player/plugin-<name>`: hotkeys, gestures, chapters, thumbnails, playlist, analytics, media-session (export `mediaSession`), persist.
@@ -177,7 +177,7 @@ Next: the [Player API reference](./api/player.md).
 ┌──────▼──────────┐           ┌────────▼─────────┐            ┌────────▼──────────┐
 │ native (always) │           │ @tomato-player/ui │            │ hotkeys, chapters, │
 │ hls  → hls.js   │ lazy      │ primitives + base │            │ thumbnails, …      │
-│ dash → dash.js  │ import()  │ CSS → 9 skins     │            │ provide()/inject() │
+│ dash → dash.js  │ import()  │ CSS → 15 skins     │            │ provide()/inject() │
 └─────────────────┘           └──────────────────┘            └────────────────────┘
 ```
 
@@ -386,6 +386,12 @@ Any plugin can implement them, so your own thumbnails source works with every sk
 | Stream *(unofficial)* | `@tomato-player/skin-stream` | Streaming-service patterns: big icons, ±10, centered title, next episode. |
 | Tube *(unofficial)* | `@tomato-player/skin-tube` | YouTube-style layout: red progress line, white icons, cast, theater toggle. |
 | Feed *(unofficial)* | `@tomato-player/skin-feed` | Facebook Watch-style layout: muted autoplay in view, tap to unmute, white progress. |
+| **Glass** | `@tomato-player/skin-glass` | Frosted glassmorphism. Translucent panel, specular edges, icy highlights. |
+| **Neon** | `@tomato-player/skin-neon` | Dark synthwave. Glowing progress, grid horizon, scanlines. |
+| **Brutal** | `@tomato-player/skin-brutal` | Neo-brutalism. Cream panels, black borders, hard shadows, zero blur. |
+| **Retro** | `@tomato-player/skin-retro` | VHS/CRT warmth. Scanlines, chunky controls, green OSD. |
+| **Float** | `@tomato-player/skin-float` | Ultra-minimal detached pill, monochrome chrome, springy motion. |
+| **CampusLoop** | `@tomato-player/skin-campusloop` | Sponsor theme. Violet + cream pill chrome, bold badges, purple sliders. |
 
 > Stream, Tube and Feed are **unofficial, platform-inspired** designs. They contain no logos, fonts or assets of any company and imply no affiliation or endorsement.
 
@@ -402,6 +408,8 @@ tube({ onNext, onTheater: (on) => layout.toggle(on) });
 feed({ autoplayInView: true });
 campus({ playLabel: 'Watch the launch', theme: 'auto', errorMessage: 'Back soon!' });
 creator({ gradient: ['#f97316', '#a855f7'] });
+glass(); neon({ atmosphere: true }); brutal({ label: 'PLAY' });
+retro({ osdLabel: 'PLAY', scanlines: true }); float(); campusloop({ badge: 'CampusLoop' });
 ```
 
 ## Design tokens
@@ -729,7 +737,7 @@ https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/
 
 ## Option 1: one script, everything included
 
-`tomato-player.global.js` contains the core, the UI primitives, all nine skins, all eight plugins and the `<tomato-player>` element. It exposes a global `TomatoPlayer` and registers the element.
+`tomato-player.global.js` contains the core, the UI primitives, all fifteen skins, all eight plugins and the `<tomato-player>` element. It exposes a global `TomatoPlayer` and registers the element.
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/tomato-player.global.js"></script>
@@ -1039,7 +1047,7 @@ Tomato Player targets **WCAG 2.2 AA** for every official skin. The test suite as
 
 # Custom skins: the complete guide
 
-A Tomato Player skin is the player's whole interface, not a color scheme. It decides which controls exist, where they go and how they look, while one shared engine (`@tomato-player/core`) handles playback, streaming, captions and state. You can use one of the nine built-in skins as is, theme it with `--tp-*` design tokens, override its CSS, or write your own skin in TypeScript and CSS and publish it as an npm package.
+A Tomato Player skin is the player's whole interface, not a color scheme. It decides which controls exist, where they go and how they look, while one shared engine (`@tomato-player/core`) handles playback, streaming, captions and state. You can use one of the fifteen built-in skins as is, theme it with `--tp-*` design tokens, override its CSS, or write your own skin in TypeScript and CSS and publish it as an npm package.
 
 This guide covers all four, in that order. It is written for media, OTT and learning-platform teams who want a player that looks like their product, and for frontend developers adding video to a React, Vue or Svelte app.
 
@@ -1082,7 +1090,7 @@ When you call `createPlayer(el, { skin })` or `player.setSkin(skin)`, the core:
 4. Writes each token as an inline custom property on the root: `accent` becomes `--tp-accent`. Keys that already start with `--` are used as they are. Tokens from `createPlayer({ tokens })` are applied after the skin's own tokens, so they win.
 5. Creates `<div class="tp-skin">` inside the root and calls `skin.mount(player, thatDiv)`.
 
-You rarely write `mount()` by hand. `@tomato-player/ui` gives you `createSkin()`, which turns a list of accessible controls into a configurable skin factory, plus every control the official skins use. All nine official skins are built this way, with no private APIs.
+You rarely write `mount()` by hand. `@tomato-player/ui` gives you `createSkin()`, which turns a list of accessible controls into a configurable skin factory, plus every control the official skins use. All fifteen official skins are built this way, with no private APIs.
 
 The core also mirrors player state onto the root as data attributes (`data-paused`, `data-playing`, `data-idle`, `data-size="sm|md|lg"` and more, listed in the [reference](#state-attributes)). Most visual behavior in a skin is CSS reacting to those attributes, not JavaScript.
 
@@ -1123,7 +1131,7 @@ Every skin package exports a factory, a default export of the same factory and a
 
 ### With the CDN bundle (no build step)
 
-The `tomato-player` bundle contains the core, the UI primitives, all nine skins and the official plugins, and registers the `<tomato-player>` element:
+The `tomato-player` bundle contains the core, the UI primitives, all fifteen skins and the official plugins, and registers the `<tomato-player>` element:
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/tomato-player.global.js"></script>
@@ -1945,7 +1953,7 @@ const skin = aurora({ rates: [1, 1.5, 2] });
 
 ### Web component and plain HTML
 
-The `<tomato-player>` element's `skin` attribute only knows the nine official skins. For a custom skin, start with `skin="none"` and set it from script:
+The `<tomato-player>` element's `skin` attribute only knows the fifteen official skins. For a custom skin, start with `skin="none"` and set it from script:
 
 ```html
 <tomato-player id="ep3" src="/media/episode-3.mp4" title="Episode 3" skin="none"></tomato-player>

@@ -1,6 +1,6 @@
 # Custom skins: the complete guide
 
-A Tomato Player skin is the player's whole interface, not a color scheme. It decides which controls exist, where they go and how they look, while one shared engine (`@tomato-player/core`) handles playback, streaming, captions and state. You can use one of the nine built-in skins as is, theme it with `--tp-*` design tokens, override its CSS, or write your own skin in TypeScript and CSS and publish it as an npm package.
+A Tomato Player skin is the player's whole interface, not a color scheme. It decides which controls exist, where they go and how they look, while one shared engine (`@tomato-player/core`) handles playback, streaming, captions and state. You can use one of the fifteen built-in skins as is, theme it with `--tp-*` design tokens, override its CSS, or write your own skin in TypeScript and CSS and publish it as an npm package.
 
 This guide covers all four, in that order. It is written for media, OTT and learning-platform teams who want a player that looks like their product, and for frontend developers adding video to a React, Vue or Svelte app.
 
@@ -43,7 +43,7 @@ When you call `createPlayer(el, { skin })` or `player.setSkin(skin)`, the core:
 4. Writes each token as an inline custom property on the root: `accent` becomes `--tp-accent`. Keys that already start with `--` are used as they are. Tokens from `createPlayer({ tokens })` are applied after the skin's own tokens, so they win.
 5. Creates `<div class="tp-skin">` inside the root and calls `skin.mount(player, thatDiv)`.
 
-You rarely write `mount()` by hand. `@tomato-player/ui` gives you `createSkin()`, which turns a list of accessible controls into a configurable skin factory, plus every control the official skins use. All nine official skins are built this way, with no private APIs.
+You rarely write `mount()` by hand. `@tomato-player/ui` gives you `createSkin()`, which turns a list of accessible controls into a configurable skin factory, plus every control the official skins use. All fifteen official skins are built this way, with no private APIs.
 
 The core also mirrors player state onto the root as data attributes (`data-paused`, `data-playing`, `data-idle`, `data-size="sm|md|lg"` and more, listed in the [reference](#state-attributes)). Most visual behavior in a skin is CSS reacting to those attributes, not JavaScript.
 
@@ -84,7 +84,7 @@ Every skin package exports a factory, a default export of the same factory and a
 
 ### With the CDN bundle (no build step)
 
-The `tomato-player` bundle contains the core, the UI primitives, all nine skins and the official plugins, and registers the `<tomato-player>` element:
+The `tomato-player` bundle contains the core, the UI primitives, all fifteen skins and the official plugins, and registers the `<tomato-player>` element:
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/tomato-player.global.js"></script>
@@ -906,7 +906,7 @@ const skin = aurora({ rates: [1, 1.5, 2] });
 
 ### Web component and plain HTML
 
-The `<tomato-player>` element's `skin` attribute only knows the nine official skins. For a custom skin, start with `skin="none"` and set it from script:
+The `<tomato-player>` element's `skin` attribute only knows the fifteen official skins. For a custom skin, start with `skin="none"` and set it from script:
 
 ```html
 <tomato-player id="ep3" src="/media/episode-3.mp4" title="Episode 3" skin="none"></tomato-player>

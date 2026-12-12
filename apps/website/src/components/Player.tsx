@@ -17,6 +17,12 @@ const skinLoaders: Record<SkinSlug, (o: any) => Promise<PlayerOptions['skin']>> 
   stream: (o) => import('@tomato-player/skin-stream').then((m) => m.stream({ subtitle: 'S1:E1 · Spring', onNext() {}, ...o })),
   tube: (o) => import('@tomato-player/skin-tube').then((m) => m.tube({ onNext() {}, onTheater() {}, ...o })),
   feed: (o) => import('@tomato-player/skin-feed').then((m) => m.feed({ autoplayInView: false, ...o })),
+  glass: (o) => import('@tomato-player/skin-glass').then((m) => m.glass(o)),
+  neon: (o) => import('@tomato-player/skin-neon').then((m) => m.neon(o)),
+  brutal: (o) => import('@tomato-player/skin-brutal').then((m) => m.brutal(o)),
+  retro: (o) => import('@tomato-player/skin-retro').then((m) => m.retro(o)),
+  float: (o) => import('@tomato-player/skin-float').then((m) => m.float(o)),
+  campusloop: (o) => import('@tomato-player/skin-campusloop').then((m) => m.campusloop(o)),
 };
 
 const pluginLoaders: Record<PluginSlug, (o: any) => Promise<Plugin<any>>> = {

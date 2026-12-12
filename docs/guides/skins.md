@@ -13,6 +13,12 @@
 | Stream *(unofficial)* | `@tomato-player/skin-stream` | Streaming-service patterns: big icons, ±10, centered title, next episode. |
 | Tube *(unofficial)* | `@tomato-player/skin-tube` | YouTube-style layout: red progress line, white icons, cast, theater toggle. |
 | Feed *(unofficial)* | `@tomato-player/skin-feed` | Facebook Watch-style layout: muted autoplay in view, tap to unmute, white progress. |
+| **Glass** | `@tomato-player/skin-glass` | Frosted glassmorphism. Translucent panel, specular edges, icy highlights. |
+| **Neon** | `@tomato-player/skin-neon` | Dark synthwave. Glowing progress, grid horizon, scanlines. |
+| **Brutal** | `@tomato-player/skin-brutal` | Neo-brutalism. Cream panels, black borders, hard shadows, zero blur. |
+| **Retro** | `@tomato-player/skin-retro` | VHS/CRT warmth. Scanlines, chunky controls, green OSD. |
+| **Float** | `@tomato-player/skin-float` | Ultra-minimal detached pill, monochrome chrome, springy motion. |
+| **CampusLoop** | `@tomato-player/skin-campusloop` | Sponsor theme. Violet + cream pill chrome, bold badges, purple sliders. |
 
 > Stream, Tube and Feed are **unofficial, platform-inspired** designs. They contain no logos, fonts or assets of any company and imply no affiliation or endorsement.
 
@@ -29,6 +35,8 @@ tube({ onNext, onTheater: (on) => layout.toggle(on) });
 feed({ autoplayInView: true });
 campus({ playLabel: 'Watch the launch', theme: 'auto', errorMessage: 'Back soon!' });
 creator({ gradient: ['#f97316', '#a855f7'] });
+glass(); neon({ atmosphere: true }); brutal({ label: 'PLAY' });
+retro({ osdLabel: 'PLAY', scanlines: true }); float(); campusloop({ badge: 'CampusLoop' });
 ```
 
 ## Design tokens
