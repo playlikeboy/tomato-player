@@ -4,7 +4,7 @@ A Tomato Player skin is the player's whole interface, not a color scheme. It dec
 
 This guide covers all four, in that order. It is written for media, OTT and learning-platform teams who want a player that looks like their product, and for frontend developers adding video to a React, Vue or Svelte app.
 
-> **Status.** Tomato Player is v0.1.0. The `@tomato-player/*` packages are not on npm yet, so every `npm i` command below works once they are published. Until then, build from the [GitHub repository](https://github.com/playlikeboy/tomato-player) (`pnpm install && pnpm build`) and link the packages, or use the CDN bundle the website serves.
+> **Status.** Tomato Player is v0.1.0, published on npm as [`tomato-player`](https://www.npmjs.com/package/tomato-player) and the [`@tomato-player/*`](https://www.npmjs.com/org/tomato-player) scope, so every `npm i` command below works as written.
 
 **On this page**
 

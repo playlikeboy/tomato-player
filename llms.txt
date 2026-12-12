@@ -9,7 +9,7 @@
 - License: MIT. Copyright (c) 2026 Tomato Player contributors. Maintained by playlikeboy (https://github.com/playlikeboy).
 - Source code: https://github.com/playlikeboy/tomato-player
 - Website and docs: https://playlikeboy.github.io/tomato-player/
-- Status: version 0.1.0, the first public release (2026-11-21). The npm packages (`@tomato-player/*` and `tomato-player`) are not published yet; build from the repository until they are.
+- Status: version 0.1.0, the first public release (2026-12-12), published on npm as `tomato-player` and the `@tomato-player/*` scope (25 packages). Install with `npm i tomato-player` or pick individual packages such as `@tomato-player/core`.
 - Skins: Minimal (default), Cinema, Studio, Creator, Learn, Campus, and the unofficial, platform-inspired Stream, Tube and Feed. The unofficial skins use no third-party logos, fonts or assets and imply no affiliation.
 - Accessibility: every official skin targets WCAG 2.2 AA (labelled buttons and sliders, visible focus, captions, keyboard shortcuts, reduced-motion support).
 - There are no published benchmarks, download counts or customer case studies.

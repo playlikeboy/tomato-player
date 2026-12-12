@@ -2,11 +2,11 @@
 
 Tomato Player is a free, open-source (MIT) web video player: a small dependency-free core that drives the native `<video>` element, with swappable skins, opt-in plugins, lazy-loaded HLS and DASH engines, and React, Vue, Svelte, web-component and CDN builds. This page takes you from install to a working player.
 
-> **Status:** version 0.1.0. The npm packages are not published yet: `npm i tomato-player` and `npm i @tomato-player/...` currently fail with `404 Not Found`. Use the jsDelivr CDN build below, or clone [the repository](https://github.com/playlikeboy/tomato-player) and run `pnpm install && pnpm build`.
+> **Status:** version 0.1.0, published on npm as [`tomato-player`](https://www.npmjs.com/package/tomato-player) and the [`@tomato-player/*`](https://www.npmjs.com/org/tomato-player) scope.
 
 ## 1. Install
 
-### From the CDN (works today)
+### From the CDN (no build step)
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/tomato-player.global.js"></script>
@@ -19,7 +19,7 @@ Tomato Player is a free, open-source (MIT) web video player: a small dependency-
 
 ES modules, HLS/DASH and version pinning are covered in the [CDN guide](guides/cdn.md).
 
-### From npm (after the first release)
+### From npm
 
 ```sh
 npm i @tomato-player/core @tomato-player/skin-minimal

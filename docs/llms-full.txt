@@ -9,7 +9,7 @@
 - License: MIT. Copyright (c) 2026 Tomato Player contributors. Maintained by playlikeboy (https://github.com/playlikeboy).
 - Source code: https://github.com/playlikeboy/tomato-player
 - Website and docs: https://playlikeboy.github.io/tomato-player/
-- Status: version 0.1.0, the first public release (2026-11-21). The npm packages (`@tomato-player/*` and `tomato-player`) are not published yet; build from the repository until they are.
+- Status: version 0.1.0, the first public release (2026-12-12), published on npm as `tomato-player` and the `@tomato-player/*` scope (25 packages). Install with `npm i tomato-player` or pick individual packages such as `@tomato-player/core`.
 - Skins: Minimal (default), Cinema, Studio, Creator, Learn, Campus, and the unofficial, platform-inspired Stream, Tube and Feed. The unofficial skins use no third-party logos, fonts or assets and imply no affiliation.
 - Accessibility: every official skin targets WCAG 2.2 AA (labelled buttons and sliders, visible focus, captions, keyboard shortcuts, reduced-motion support).
 - There are no published benchmarks, download counts or customer case studies.
@@ -33,11 +33,11 @@ Key facts for code generation:
 
 Tomato Player is a free, open-source (MIT) web video player: a small dependency-free core that drives the native `<video>` element, with swappable skins, opt-in plugins, lazy-loaded HLS and DASH engines, and React, Vue, Svelte, web-component and CDN builds. This page takes you from install to a working player.
 
-> **Status:** version 0.1.0. The npm packages are not published yet: `npm i tomato-player` and `npm i @tomato-player/...` currently fail with `404 Not Found`. Use the jsDelivr CDN build below, or clone [the repository](https://github.com/playlikeboy/tomato-player) and run `pnpm install && pnpm build`.
+> **Status:** version 0.1.0, published on npm as [`tomato-player`](https://www.npmjs.com/package/tomato-player) and the [`@tomato-player/*`](https://www.npmjs.com/org/tomato-player) scope.
 
 ## 1. Install
 
-### From the CDN (works today)
+### From the CDN (no build step)
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/tomato-player.global.js"></script>
@@ -50,7 +50,7 @@ Tomato Player is a free, open-source (MIT) web video player: a small dependency-
 
 ES modules, HLS/DASH and version pinning are covered in the [CDN guide](guides/cdn.md).
 
-### From npm (after the first release)
+### From npm
 
 ```sh
 npm i @tomato-player/core @tomato-player/skin-minimal
@@ -817,15 +817,15 @@ https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@<commit>/tomato-player.glo
 
 A pinned URL never changes, so it is cached for a long time and is safe to use with Subresource Integrity. jsDelivr shows the `integrity` hash for any file at `https://www.jsdelivr.com/package/gh/playlikeboy/tomato-player`.
 
-## After the npm release
+## From npm via jsDelivr
 
-Once the packages are on npm, jsDelivr serves them from the npm registry too, with semver ranges:
+The packages are published on npm, so jsDelivr also serves them from the npm registry, with semver ranges:
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/tomato-player@0/dist/tomato-player.global.js"></script>
 ```
 
-and `https://cdn.jsdelivr.net/npm/@tomato-player/core@0/+esm` for single packages. Until then, `npm i tomato-player` and `npm i @tomato-player/...` return `404 Not Found`; use the GitHub URLs above.
+and `https://cdn.jsdelivr.net/npm/@tomato-player/core@0/+esm` for single packages. The same builds are on unpkg (`https://unpkg.com/tomato-player`) and esm.sh (`https://esm.sh/tomato-player`).
 
 ## Content Security Policy
 
@@ -1043,7 +1043,7 @@ A Tomato Player skin is the player's whole interface, not a color scheme. It dec
 
 This guide covers all four, in that order. It is written for media, OTT and learning-platform teams who want a player that looks like their product, and for frontend developers adding video to a React, Vue or Svelte app.
 
-> **Status.** Tomato Player is v0.1.0. The `@tomato-player/*` packages are not on npm yet, so every `npm i` command below works once they are published. Until then, build from the [GitHub repository](https://github.com/playlikeboy/tomato-player) (`pnpm install && pnpm build`) and link the packages, or use the CDN bundle the website serves.
+> **Status.** Tomato Player is v0.1.0, published on npm as [`tomato-player`](https://www.npmjs.com/package/tomato-player) and the [`@tomato-player/*`](https://www.npmjs.com/org/tomato-player) scope, so every `npm i` command below works as written.
 
 **On this page**
 

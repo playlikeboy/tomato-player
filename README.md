@@ -10,6 +10,7 @@ A modular, accessible, SSR-safe video player ecosystem for the web.<br/>
 A tiny core, swappable skins, community plugins, HLS/DASH on demand, and first-class React, Vue, Svelte and HTML support.
 
 [![CI](https://github.com/playlikeboy/tomato-player/actions/workflows/ci.yml/badge.svg)](https://github.com/playlikeboy/tomato-player/actions/workflows/ci.yml)
+[![npm](https://img.shields.io/npm/v/tomato-player.svg)](https://www.npmjs.com/package/tomato-player)
 [![License: MIT](https://img.shields.io/badge/license-MIT-ef4444.svg)](LICENSE)
 ![core 5.7 KB gz](https://img.shields.io/badge/core-5.7%20KB%20gz-16a34a.svg)
 ![full player 15.7 KB gz](https://img.shields.io/badge/full%20player-15.7%20KB%20gz-16a34a.svg)
@@ -40,18 +41,16 @@ Picking a web video player usually means choosing between **a heavy all-in-one**
 
 ## Quick start
 
-> The npm packages are not published yet (`npm i` returns 404). Until then, load it from jsDelivr:
->
-> ```html
-> <script src="https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@cdn/tomato-player.global.js"></script>
-> ```
->
-> See the [CDN guide](docs/guides/cdn.md) for ES modules and import maps.
-
-After the first npm release:
+All 25 packages are on npm: the [`tomato-player`](https://www.npmjs.com/package/tomato-player) bundle and the [`@tomato-player/*`](https://www.npmjs.com/org/tomato-player) scope. Install just the pieces you need:
 
 ```sh
 npm i @tomato-player/core @tomato-player/skin-minimal
+```
+
+Or the batteries-included bundle (core, UI, every official skin and plugin):
+
+```sh
+npm i tomato-player
 ```
 
 ```ts

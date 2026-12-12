@@ -98,15 +98,15 @@ https://cdn.jsdelivr.net/gh/playlikeboy/tomato-player@<commit>/tomato-player.glo
 
 A pinned URL never changes, so it is cached for a long time and is safe to use with Subresource Integrity. jsDelivr shows the `integrity` hash for any file at `https://www.jsdelivr.com/package/gh/playlikeboy/tomato-player`.
 
-## After the npm release
+## From npm via jsDelivr
 
-Once the packages are on npm, jsDelivr serves them from the npm registry too, with semver ranges:
+The packages are published on npm, so jsDelivr also serves them from the npm registry, with semver ranges:
 
 ```html
 <script src="https://cdn.jsdelivr.net/npm/tomato-player@0/dist/tomato-player.global.js"></script>
 ```
 
-and `https://cdn.jsdelivr.net/npm/@tomato-player/core@0/+esm` for single packages. Until then, `npm i tomato-player` and `npm i @tomato-player/...` return `404 Not Found`; use the GitHub URLs above.
+and `https://cdn.jsdelivr.net/npm/@tomato-player/core@0/+esm` for single packages. The same builds are on unpkg (`https://unpkg.com/tomato-player`) and esm.sh (`https://esm.sh/tomato-player`).
 
 ## Content Security Policy
 

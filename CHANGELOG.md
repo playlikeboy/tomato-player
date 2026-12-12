@@ -1,8 +1,8 @@
 # Changelog
 
-## 0.1.0 (2026-11-21)
+## 0.1.0 (2026-12-12)
 
-First public release.
+First public release, published to npm as `tomato-player` and 24 `@tomato-player/*` packages.
 
 - **core:** player engine with immutable store, typed events, provider selection, runtime skin swapping, plugins with `provide`/`inject`, i18n, AbortSignal-scoped lifecycle, SSR-safe imports, autoplay fallback to muted, iPhone pseudo-fullscreen fallback.
 - **ui:** accessible primitives (buttons, sliders, settings menu, time and live displays, overlays, caption overlay, cast, in-view autoplay), original icon set, base stylesheet with design tokens and container queries, `createSkin()`.
