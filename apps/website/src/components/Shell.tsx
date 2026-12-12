@@ -93,6 +93,14 @@ export function Shell({ children, docSections }: { children: ReactNode; docSecti
           topNav={topNav}
           sideNav={pathname.startsWith('/docs') ? <DocsNav sections={docSections} pathname={pathname} /> : undefined}
         >
+          <HStack gap={2} vAlign="center" hAlign="center" wrap="wrap" paddingInline={4} paddingBlock={2}>
+            <Text weight="semibold">🍅 v0.1.0 is live on npm</Text>
+            <Text color="secondary">npm install tomato-player</Text>
+            <ALink href="https://www.npmjs.com/package/tomato-player" isExternalLink>
+              View on npm
+            </ALink>
+          </HStack>
+          <Divider />
           {children}
           <Footer />
         </AppShell>
