@@ -54,11 +54,11 @@
     "tomato-player": "workspace:*"
   },
   "devDependencies": {
-    "@astryxdesign/cli": "0.7.17",
-    "@types/react": "^19.0.0",
+    "@astryxdesign/cli": "0.7.21",
+    "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "pagefind": "^1.6.0",
-    "typescript": "^5.6.3"
+    "typescript": "^7.0.2"
   },
   "description": "Tomato Player website: landing, docs, skin gallery, demos and playground. Built with Next.js and the Astryx design system."
 }
